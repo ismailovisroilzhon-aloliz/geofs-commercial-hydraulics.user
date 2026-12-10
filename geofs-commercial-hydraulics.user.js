@@ -3,9 +3,11 @@
 // @namespace    http://tampermonkey.net/
 // @version      1.2
 // @description  Adds Airbus PTU bark and Boeing hydraulic pump whine on engine startup and shutdown in GeoFS.
-// @author       You
+// @author       ismailovisroilzhon-aloliz
+// @license      MIT
 // @match        https://www.geo-fs.com/geofs.php*
 // @match        https://geo-fs.com/geofs.php*
+// @match        https://beta.geo-fs.com/geofs.php*
 // @grant        none
 // ==/UserScript==
 
