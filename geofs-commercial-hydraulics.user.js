@@ -26,7 +26,7 @@
     };
 
     const SETTINGS = {
-        startupVolume: 1.0,    // Full volume on startup (0.0 to 1.0)
+        startupVolume: 0.80,    // Full volume on startup (0.0 to 1.0)
         shutdownVolume: 0.45,  // Lower volume on shutdown (0.0 to 1.0)
         startupDelayMs: 2500,  // 2.5s delay after pressing 'E' so engines start spooling first
         groundOnly: true       // Prevent triggering mid-flight on air spawns or restarts
